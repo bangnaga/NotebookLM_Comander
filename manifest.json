@@ -1,0 +1,26 @@
+{
+  "manifest_version": 3,
+  "name": "NotebookLM Commander",
+  "version": "1.0",
+  "description": "Automate interactions with Google NotebookLM",
+  "permissions": [
+    "activeTab",
+    "scripting"
+  ],
+  "host_permissions": [
+    "https://notebooklm.google.com/*"
+  ],
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://notebooklm.google.com/*"
+      ],
+      "js": [
+        "content.js"
+      ]
+    }
+  ]
+}
